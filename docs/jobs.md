@@ -7,9 +7,9 @@
 | CIF | 13390452 |
 | Brand | Netpro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-25 |
+| LastScraped | 2026-12-26 |
 
-## Jobs (9)
+## Jobs (6)
 
 ### TEHNICIAN DEVIZIER
 
@@ -37,24 +37,6 @@
 
 ### Tehnician devizier
 
-- **URL**: [https://jobica.ro/job/tehnician-devizier-oradea-anofm-3205922](https://jobica.ro/job/tehnician-devizier-oradea-anofm-3205922)
-- **Location**: Municipiul Oradea
-- **Status**: scraped
-
-### Muncitor necalificat la demolarea cladirilor, captuseli zidarie, placi mozaic, faianta, gresie, parchet
-
-- **URL**: [https://jobica.ro/job/muncitor-necalificat-oradea-anofm-3173122](https://jobica.ro/job/muncitor-necalificat-oradea-anofm-3173122)
-- **Location**: Municipiul Oradea
-- **Status**: scraped
-
-### Specialist in achizitii
-
-- **URL**: [https://jobica.ro/job/specialist-achizitii-oradea-anofm-3173115](https://jobica.ro/job/specialist-achizitii-oradea-anofm-3173115)
-- **Location**: Municipiul Oradea
-- **Status**: scraped
-
-### Tehnician devizier
-
 - **URL**: [https://cauta.ro/locuri-de-munca/anunt/tehnician-devizier-oradea-bihor-3205922](https://cauta.ro/locuri-de-munca/anunt/tehnician-devizier-oradea-bihor-3205922)
 - **Location**: MUNICIPIUL ORADEA
 - **Work Mode**: on-site
@@ -78,4 +60,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-25T12:54:14Z_
+_Generated at 2026-12-26T12:17:03Z_
