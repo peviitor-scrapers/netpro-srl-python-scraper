@@ -7,7 +7,7 @@
 | CIF | 13390452 |
 | Brand | Netpro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-30 |
+| LastScraped | 2026-12-31 |
 
 ## Jobs (9)
 
@@ -78,4 +78,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-30T13:29:24Z_
+_Generated at 2026-12-31T13:44:13Z_
